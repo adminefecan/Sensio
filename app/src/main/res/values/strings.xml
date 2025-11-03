@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sensio</string>
+    <string name="accessibility_service_label">Otomatik Çizim Servisi</string>
+    <string name="accessibility_service_description">Sensionun otomatik çizim servisi</string>
+
+</resources>
